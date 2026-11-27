@@ -8,6 +8,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
 
 body {
@@ -27,6 +28,15 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 75px;
+    padding: 0 8%;
+    box-sizing: border-box;
+    background-color: #111827;
+    z-index: 1000;
 }
 
 .logo {
@@ -42,9 +52,13 @@ header {
 
 .nav-links {
     display: flex;
-    gap: 32px;
+    align-items: center;
+    gap: 30px;
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
+
 
 .nav-links a {
     color: #cbd5e1;
@@ -63,6 +77,7 @@ header {
     display: flex;
     align-items: center;
     padding: 60px 8%;
+    padding-top: 150px;
 }
 
 .hero-content {
@@ -253,5 +268,199 @@ header {
 @media (max-width: 400px) {
     .skills-container {
         grid-template-columns: 1fr;
+    }
+}
+
+
+/* Skills Section */
+.skills {
+    padding: 100px 8%;
+    background-color: #0b1120;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: #1e293b;
+    padding: 35px 20px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 8px 25px rgba(167, 139, 250, 0.12);
+}
+
+.skill-card h3 {
+    color: #a78bfa;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Projects Section */
+.projects {
+    padding: 100px 8%;
+    background-color: #111827;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.project-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 35px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.project-info h3 {
+    font-size: 23px;
+    margin-bottom: 18px;
+    color: #f8fafc;
+}
+
+.project-info p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    background-color: #334155;
+    color: #c4b5fd;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.project-link {
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contact Section */
+.contact {
+    padding: 100px 8%;
+    background-color: #0b1120;
+}
+
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-content h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contact-content p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+.footer {
+    background-color: #111827;
+    padding: 25px 8%;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+
+.footer p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin: 7px 0;
+}
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding-top: 170px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
     }
 }
